@@ -734,6 +734,35 @@
       }
     }
 
+    .proj-hero-card.wise {
+      background: linear-gradient(135deg, #042f2e 0%, #115e59 50%, #0e7490 100%);
+      box-shadow: 0 8px 40px rgba(13, 148, 136, .3);
+    }
+
+    .proj-hero-card.wise:hover {
+      box-shadow: 0 16px 60px rgba(13, 148, 136, .4);
+    }
+
+    .proj-hero-card.wise .phc-eyebrow {
+      color: #5eead4;
+    }
+
+    .proj-hero-card.wise .phc-desc {
+      color: #ccfbf1;
+    }
+
+    .proj-hero-card.wise .phc-tag {
+      color: #f0fdfa;
+    }
+
+    .proj-hero-card.wise .phc-link.live {
+      color: #0f766e;
+    }
+
+    .proj-hero-card.wise .phc-link.live:hover {
+      background: #f0fdfa;
+    }
+
     .phc-eyebrow {
       font-family: 'JetBrains Mono', monospace;
       font-size: 10px;
@@ -1459,6 +1488,29 @@
     <div class="container">
       <div class="eyebrow reveal">Work</div>
       <h2 class="sec-title reveal">Featured Projects</h2>
+
+      <!-- WiseWiki hero card (top featured) -->
+      <div class="proj-hero-card wise reveal">
+        <div>
+          <div class="phc-eyebrow">Featured Project · Open Source</div>
+          <div class="phc-title">WiseWiki</div>
+          <div class="phc-desc">A local-first, Karpathy-style LLM wiki. An LLM compiles your sources (docs, PDFs, web
+            pages, repos) once into an interlinked markdown knowledge base, organised into notebooks per domain and
+            browsed in an Obsidian-like viewer with graph view, search and chat. Runs on your laptop with Ollama, with
+            optional per-step routing to Claude, OpenAI or Grok while private topics stay on your machine.</div>
+          <div class="phc-tags">
+            <span class="phc-tag">Python (stdlib only)</span><span class="phc-tag">LLMs</span>
+            <span class="phc-tag">Ollama</span><span class="phc-tag">Claude API</span>
+            <span class="phc-tag">SQLite FTS</span><span class="phc-tag">MCP</span>
+          </div>
+          <div class="phc-links">
+            <a class="phc-link live" href="https://github.com/nithindd/wisewiki" target="_blank">GitHub</a>
+            <a class="phc-link gh" href="https://github.com/nithindd/wisewiki/blob/develop/docs/ARCHITECTURE.md"
+              target="_blank">Architecture</a>
+          </div>
+        </div>
+        <div class="phc-badge">🧠</div>
+      </div>
 
       <!-- FinanceHub hero card -->
       <div class="proj-hero-card reveal">
